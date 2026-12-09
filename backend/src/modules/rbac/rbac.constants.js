@@ -1,0 +1,177 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.DEFAULT_ROLE_DEFINITIONS = exports.SYSTEM_PERMISSIONS = void 0;
+const models_1 = require("../../models");
+exports.SYSTEM_PERMISSIONS = [
+    // Products & Catalogue
+    { key: 'products.read', resource: 'products', action: 'read', description: 'View products in admin panel' },
+    { key: 'products.create', resource: 'products', action: 'create', description: 'Create new products' },
+    { key: 'products.update', resource: 'products', action: 'update', description: 'Edit or publish/unpublish products' },
+    { key: 'products.delete', resource: 'products', action: 'delete', description: 'Archive/delete products' },
+    { key: 'categories.read', resource: 'categories', action: 'read', description: 'View categories' },
+    { key: 'categories.create', resource: 'categories', action: 'create', description: 'Create categories' },
+    { key: 'categories.update', resource: 'categories', action: 'update', description: 'Update categories' },
+    { key: 'categories.delete', resource: 'categories', action: 'delete', description: 'Archive/delete categories' },
+    { key: 'brands.read', resource: 'brands', action: 'read', description: 'View brands' },
+    { key: 'brands.create', resource: 'brands', action: 'create', description: 'Create brands' },
+    { key: 'brands.update', resource: 'brands', action: 'update', description: 'Update brands' },
+    { key: 'brands.delete', resource: 'brands', action: 'delete', description: 'Delete brands' },
+    // Inventory & Warehouses & Suppliers
+    { key: 'inventory.read', resource: 'inventory', action: 'read', description: 'View inventory and batches' },
+    { key: 'inventory.adjust', resource: 'inventory', action: 'adjust', description: 'Adjust inventory quantities' },
+    { key: 'inventory.transfer', resource: 'inventory', action: 'transfer', description: 'Create and complete stock transfers' },
+    { key: 'warehouses.read', resource: 'warehouses', action: 'read', description: 'View warehouses' },
+    { key: 'warehouses.manage', resource: 'warehouses', action: 'manage', description: 'Create and update warehouses' },
+    { key: 'suppliers.read', resource: 'suppliers', action: 'read', description: 'View suppliers and purchase orders' },
+    { key: 'suppliers.manage', resource: 'suppliers', action: 'manage', description: 'Manage suppliers, POs, and goods receipts' },
+    { key: 'purchase_orders.approve', resource: 'purchase_orders', action: 'approve', description: 'Approve or reject purchase orders' },
+    // Orders & Shipments
+    { key: 'orders.read', resource: 'orders', action: 'read', description: 'View all orders' },
+    { key: 'orders.create', resource: 'orders', action: 'create', description: 'Create orders' },
+    { key: 'orders.update', resource: 'orders', action: 'update', description: 'Transition order statuses' },
+    { key: 'orders.cancel', resource: 'orders', action: 'cancel', description: 'Cancel orders' },
+    { key: 'shipments.read', resource: 'shipments', action: 'read', description: 'View shipments and delivery partners' },
+    { key: 'shipments.manage', resource: 'shipments', action: 'manage', description: 'Create and update shipments' },
+    // Prescriptions
+    { key: 'prescriptions.read', resource: 'prescriptions', action: 'read', description: 'View customer prescriptions' },
+    { key: 'prescriptions.assign', resource: 'prescriptions', action: 'assign', description: 'Assign pharmacist to prescriptions' },
+    { key: 'prescriptions.approve', resource: 'prescriptions', action: 'approve', description: 'Clinically approve prescriptions (Pharmacist)' },
+    { key: 'prescriptions.reject', resource: 'prescriptions', action: 'reject', description: 'Reject or request clarification on prescriptions' },
+    // Payments & Refunds & Returns
+    { key: 'payments.read', resource: 'payments', action: 'read', description: 'View payment transactions' },
+    { key: 'payments.reconcile', resource: 'payments', action: 'reconcile', description: 'Reconcile payments' },
+    { key: 'refunds.read', resource: 'refunds', action: 'read', description: 'View refunds and returns' },
+    { key: 'refunds.create', resource: 'refunds', action: 'create', description: 'Initiate refunds' },
+    { key: 'refunds.approve', resource: 'refunds', action: 'approve', description: 'Approve and execute refunds' },
+    // Customers & Support
+    { key: 'customers.read', resource: 'customers', action: 'read', description: 'View customer profiles and order histories' },
+    { key: 'customers.update', resource: 'customers', action: 'update', description: 'Edit, suspend, or activate customers' },
+    { key: 'support.read', resource: 'support', action: 'read', description: 'View support tickets' },
+    { key: 'support.manage', resource: 'support', action: 'manage', description: 'Reply, assign, and resolve support tickets' },
+    // Doctors & Marketing & Reviews
+    { key: 'doctors.read', resource: 'doctors', action: 'read', description: 'View doctors and consultations' },
+    { key: 'doctors.manage', resource: 'doctors', action: 'manage', description: 'Create, verify, and manage doctors' },
+    { key: 'marketing.read', resource: 'marketing', action: 'read', description: 'View coupons, campaigns, and banners' },
+    { key: 'marketing.manage', resource: 'marketing', action: 'manage', description: 'Create and manage coupons, campaigns, and banners' },
+    { key: 'reviews.moderate', resource: 'reviews', action: 'moderate', description: 'Approve or reject product reviews' },
+    // Staff, RBAC, Analytics, Audit, Settings
+    { key: 'staff.read', resource: 'staff', action: 'read', description: 'View staff members' },
+    { key: 'staff.create', resource: 'staff', action: 'create', description: 'Create or invite staff members' },
+    { key: 'staff.update', resource: 'staff', action: 'update', description: 'Edit staff profiles and permissions' },
+    { key: 'staff.deactivate', resource: 'staff', action: 'deactivate', description: 'Suspend or deactivate staff accounts' },
+    { key: 'roles.read', resource: 'roles', action: 'read', description: 'View roles and permissions' },
+    { key: 'roles.create', resource: 'roles', action: 'create', description: 'Create custom roles' },
+    { key: 'roles.update', resource: 'roles', action: 'update', description: 'Modify role permissions' },
+    { key: 'roles.assign', resource: 'roles', action: 'assign', description: 'Assign roles to staff' },
+    { key: 'reports.read', resource: 'reports', action: 'read', description: 'View analytics dashboard and reports' },
+    { key: 'reports.export', resource: 'reports', action: 'export', description: 'Export analytical reports' },
+    { key: 'audit.read', resource: 'audit', action: 'read', description: 'View system activity and audit logs' },
+    { key: 'settings.read', resource: 'settings', action: 'read', description: 'View system settings' },
+    { key: 'settings.update', resource: 'settings', action: 'update', description: 'Modify business and operational settings' },
+    { key: 'notifications.manage', resource: 'notifications', action: 'manage', description: 'Manage notification templates' },
+];
+exports.DEFAULT_ROLE_DEFINITIONS = [
+    {
+        code: models_1.SystemRoleCode.SUPER_ADMIN,
+        name: 'Super Admin',
+        description: 'Full unrestricted administrative access across MediCare',
+        isStaffRole: true,
+        permissionKeys: exports.SYSTEM_PERMISSIONS.map((p) => p.key),
+    },
+    {
+        code: models_1.SystemRoleCode.SUB_ADMIN,
+        name: 'Sub Admin',
+        description: 'Configurable operational administrator without Super Admin privilege escalation',
+        isStaffRole: true,
+        permissionKeys: [
+            'products.read', 'products.create', 'products.update',
+            'categories.read', 'categories.create', 'categories.update',
+            'brands.read', 'brands.create', 'brands.update',
+            'orders.read', 'orders.update', 'customers.read',
+            'reports.read', 'support.read', 'marketing.read',
+        ],
+    },
+    {
+        code: models_1.SystemRoleCode.PHARMACIST,
+        name: 'Pharmacist',
+        description: 'Licensed pharmacist authorized to review, approve, and reject prescriptions',
+        isStaffRole: true,
+        permissionKeys: [
+            'prescriptions.read', 'prescriptions.assign', 'prescriptions.approve', 'prescriptions.reject',
+            'products.read', 'orders.read', 'customers.read',
+        ],
+    },
+    {
+        code: models_1.SystemRoleCode.INVENTORY_MANAGER,
+        name: 'Inventory Manager',
+        description: 'Manages warehouses, stock batches, FEFO inventory, suppliers, and procurement',
+        isStaffRole: true,
+        permissionKeys: [
+            'inventory.read', 'inventory.adjust', 'inventory.transfer',
+            'warehouses.read', 'warehouses.manage',
+            'suppliers.read', 'suppliers.manage', 'purchase_orders.approve',
+            'products.read', 'products.update', 'reports.read',
+        ],
+    },
+    {
+        code: models_1.SystemRoleCode.ORDER_MANAGER,
+        name: 'Order Manager',
+        description: 'Manages customer order fulfillment, status updates, and shipments',
+        isStaffRole: true,
+        permissionKeys: [
+            'orders.read', 'orders.update', 'orders.cancel',
+            'shipments.read', 'shipments.manage',
+            'customers.read', 'inventory.read', 'prescriptions.read',
+        ],
+    },
+    {
+        code: models_1.SystemRoleCode.FINANCE_MANAGER,
+        name: 'Finance Manager',
+        description: 'Manages payments, reconciliation, refunds, invoices, and financial reports',
+        isStaffRole: true,
+        permissionKeys: [
+            'payments.read', 'payments.reconcile',
+            'refunds.read', 'refunds.create', 'refunds.approve',
+            'orders.read', 'reports.read', 'reports.export',
+        ],
+    },
+    {
+        code: models_1.SystemRoleCode.MARKETING_MANAGER,
+        name: 'Marketing Manager',
+        description: 'Manages coupons, health campaigns, banners, and review moderation',
+        isStaffRole: true,
+        permissionKeys: [
+            'marketing.read', 'marketing.manage',
+            'products.read', 'categories.read', 'brands.read',
+            'reviews.moderate', 'reports.read',
+        ],
+    },
+    {
+        code: models_1.SystemRoleCode.CUSTOMER_SUPPORT,
+        name: 'Customer Support',
+        description: 'Handles customer support tickets, order inquiries, and basic customer assistance',
+        isStaffRole: true,
+        permissionKeys: [
+            'support.read', 'support.manage',
+            'customers.read', 'orders.read', 'shipments.read',
+            'refunds.read', 'prescriptions.read',
+        ],
+    },
+    {
+        code: models_1.SystemRoleCode.ANALYST,
+        name: 'Business Analyst',
+        description: 'Read-only access to dashboards, analytics, and report exports',
+        isStaffRole: true,
+        permissionKeys: [
+            'reports.read', 'reports.export',
+            'orders.read', 'products.read', 'inventory.read', 'customers.read', 'payments.read',
+        ],
+    },
+    {
+        code: models_1.SystemRoleCode.CUSTOMER,
+        name: 'Customer',
+        description: 'Standard MediCare customer account',
+        isStaffRole: false,
+        permissionKeys: [],
+    },
+];

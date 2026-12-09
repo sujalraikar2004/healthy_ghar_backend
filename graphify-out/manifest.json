@@ -1,0 +1,20 @@
+{
+  "package.json": {
+    "mtime": 1796035244.1232674,
+    "seen": 1796053555.9877145,
+    "ast_hash": "745fddf8480a7d024029e53fb35dd053",
+    "semantic_hash": "745fddf8480a7d024029e53fb35dd053"
+  },
+  "tsconfig.json": {
+    "mtime": 1796034964.5040195,
+    "seen": 1796053555.9877203,
+    "ast_hash": "bf939c536d8cdb2a3e0d50d2501906c6",
+    "semantic_hash": "bf939c536d8cdb2a3e0d50d2501906c6"
+  },
+  "package-lock.json": {
+    "mtime": 1796053254.5201988,
+    "seen": 1796053555.987723,
+    "ast_hash": "18c985aeecd334191e9261e511ddd865",
+    "semantic_hash": "18c985aeecd334191e9261e511ddd865"
+  }
+}

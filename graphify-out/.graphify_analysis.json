@@ -1,0 +1,1086 @@
+{
+  "communities": {
+    "0": [
+      "healthy_ghar_backend::package",
+      "healthy_ghar_backend::package_author",
+      "healthy_ghar_backend::package_dependencies_zod",
+      "healthy_ghar_backend::package_description",
+      "healthy_ghar_backend::package_devdependencies_types_express",
+      "healthy_ghar_backend::package_engines",
+      "healthy_ghar_backend::package_engines_node",
+      "healthy_ghar_backend::package_license",
+      "healthy_ghar_backend::package_main",
+      "healthy_ghar_backend::package_name",
+      "healthy_ghar_backend::package_private",
+      "healthy_ghar_backend::package_version",
+      "healthy_ghar_backend::ref_types_express",
+      "healthy_ghar_backend::ref_zod"
+    ],
+    "1": [
+      "healthy_ghar_backend::tsconfig",
+      "healthy_ghar_backend::tsconfig_compileroptions",
+      "healthy_ghar_backend::tsconfig_compileroptions_esmoduleinterop",
+      "healthy_ghar_backend::tsconfig_compileroptions_forceconsistentcasinginfilenames",
+      "healthy_ghar_backend::tsconfig_compileroptions_module",
+      "healthy_ghar_backend::tsconfig_compileroptions_moduleresolution",
+      "healthy_ghar_backend::tsconfig_compileroptions_outdir",
+      "healthy_ghar_backend::tsconfig_compileroptions_resolvejsonmodule",
+      "healthy_ghar_backend::tsconfig_compileroptions_rootdir",
+      "healthy_ghar_backend::tsconfig_compileroptions_skiplibcheck",
+      "healthy_ghar_backend::tsconfig_compileroptions_strict",
+      "healthy_ghar_backend::tsconfig_compileroptions_target",
+      "healthy_ghar_backend::tsconfig_compileroptions_types",
+      "healthy_ghar_backend::tsconfig_exclude",
+      "healthy_ghar_backend::tsconfig_include"
+    ],
+    "2": [
+      "healthy_ghar_backend::package_scripts",
+      "healthy_ghar_backend::package_scripts_build",
+      "healthy_ghar_backend::package_scripts_create_super_admin",
+      "healthy_ghar_backend::package_scripts_dev",
+      "healthy_ghar_backend::package_scripts_dev_backend",
+      "healthy_ghar_backend::package_scripts_seed",
+      "healthy_ghar_backend::package_scripts_start",
+      "healthy_ghar_backend::package_scripts_test",
+      "healthy_ghar_backend::package_scripts_typecheck"
+    ],
+    "3": [
+      "healthy_ghar_backend::package_dependencies",
+      "healthy_ghar_backend::package_dependencies_bcryptjs",
+      "healthy_ghar_backend::package_dependencies_bullmq",
+      "healthy_ghar_backend::package_dependencies_cookie_parser",
+      "healthy_ghar_backend::package_dependencies_dotenv",
+      "healthy_ghar_backend::package_dependencies_helmet",
+      "healthy_ghar_backend::package_dependencies_ioredis",
+      "healthy_ghar_backend::package_dependencies_jsonwebtoken",
+      "healthy_ghar_backend::package_dependencies_nodemailer",
+      "healthy_ghar_backend::package_dependencies_pino",
+      "healthy_ghar_backend::package_dependencies_swagger_ui_express",
+      "healthy_ghar_backend::ref_bcryptjs",
+      "healthy_ghar_backend::ref_bullmq",
+      "healthy_ghar_backend::ref_cookie_parser",
+      "healthy_ghar_backend::ref_dotenv",
+      "healthy_ghar_backend::ref_helmet",
+      "healthy_ghar_backend::ref_ioredis",
+      "healthy_ghar_backend::ref_jsonwebtoken",
+      "healthy_ghar_backend::ref_nodemailer",
+      "healthy_ghar_backend::ref_pino",
+      "healthy_ghar_backend::ref_swagger_ui_express"
+    ],
+    "4": [
+      "healthy_ghar_backend::package_devdependencies",
+      "healthy_ghar_backend::package_devdependencies_nodemon",
+      "healthy_ghar_backend::package_devdependencies_tsx",
+      "healthy_ghar_backend::package_devdependencies_types_cookie_parser",
+      "healthy_ghar_backend::package_devdependencies_types_cors",
+      "healthy_ghar_backend::package_devdependencies_types_jsonwebtoken",
+      "healthy_ghar_backend::package_devdependencies_types_multer",
+      "healthy_ghar_backend::package_devdependencies_types_node",
+      "healthy_ghar_backend::package_devdependencies_types_nodemailer",
+      "healthy_ghar_backend::package_devdependencies_types_swagger_ui_express",
+      "healthy_ghar_backend::package_devdependencies_typescript",
+      "healthy_ghar_backend::package_devdependencies_vitest",
+      "healthy_ghar_backend::ref_nodemon",
+      "healthy_ghar_backend::ref_tsx",
+      "healthy_ghar_backend::ref_types_cookie_parser",
+      "healthy_ghar_backend::ref_types_cors",
+      "healthy_ghar_backend::ref_types_jsonwebtoken",
+      "healthy_ghar_backend::ref_types_multer",
+      "healthy_ghar_backend::ref_types_node",
+      "healthy_ghar_backend::ref_types_nodemailer",
+      "healthy_ghar_backend::ref_types_swagger_ui_express",
+      "healthy_ghar_backend::ref_typescript",
+      "healthy_ghar_backend::ref_vitest"
+    ],
+    "5": [
+      "dist::src_modules_auth_auth_service",
+      "dist::src_modules_auth_auth_service_acceptstaffinvitation",
+      "dist::src_modules_auth_auth_service_changepassword",
+      "dist::src_modules_auth_auth_service_clearauthcookies",
+      "dist::src_modules_auth_auth_service_crypto_1",
+      "dist::src_modules_auth_auth_service_forgotpassword",
+      "dist::src_modules_auth_auth_service_formatsafeuser",
+      "dist::src_modules_auth_auth_service_listsessions",
+      "dist::src_modules_auth_auth_service_login",
+      "dist::src_modules_auth_auth_service_logout",
+      "dist::src_modules_auth_auth_service_logoutall",
+      "dist::src_modules_auth_auth_service_refreshsession",
+      "dist::src_modules_auth_auth_service_registercustomer",
+      "dist::src_modules_auth_auth_service_requestemailchange",
+      "dist::src_modules_auth_auth_service_resendemailotp",
+      "dist::src_modules_auth_auth_service_resendphoneotp",
+      "dist::src_modules_auth_auth_service_resetpassword",
+      "dist::src_modules_auth_auth_service_revokesession",
+      "dist::src_modules_auth_auth_service_setauthcookies",
+      "dist::src_modules_auth_auth_service_verifyemail",
+      "dist::src_modules_auth_auth_service_verifyemailchange",
+      "dist::src_modules_auth_auth_service_verifyphone",
+      "dist::src_modules_auth_auth_service_verifyresetotp",
+      "dist::src_services_otp_service",
+      "dist::src_services_otp_service_consumeresettoken",
+      "dist::src_services_otp_service_crypto_1",
+      "dist::src_services_otp_service_issueotp",
+      "dist::src_services_otp_service_issuephoneotp",
+      "dist::src_services_otp_service_verifyotp",
+      "dist::src_services_otp_service_verifyphoneotp",
+      "dist::src_utils_jwt",
+      "dist::src_utils_jwt_crypto_1",
+      "dist::src_utils_jwt_hashtoken",
+      "dist::src_utils_jwt_jsonwebtoken_1",
+      "dist::src_utils_jwt_parsedurationms",
+      "dist::src_utils_jwt_signaccesstoken",
+      "dist::src_utils_jwt_signrefreshtoken",
+      "dist::src_utils_jwt_verifyaccesstoken",
+      "dist::src_utils_jwt_verifyrefreshtoken",
+      "dist::src_utils_otp",
+      "dist::src_utils_otp_crypto_1",
+      "dist::src_utils_otp_generatesecureotp",
+      "dist::src_utils_otp_hashotp",
+      "dist::src_utils_otp_verifyotphash"
+    ],
+    "6": [
+      "healthy_ghar_backend::package_dependencies_cors",
+      "healthy_ghar_backend::ref_cors"
+    ],
+    "7": [
+      "dist::src_config_storage",
+      "dist::src_config_storage_path_1",
+      "dist::src_middleware_authorize",
+      "dist::src_middleware_authorize_authorize",
+      "dist::src_middleware_authorize_requirestaff",
+      "dist::src_middleware_authorize_requiresuperadmin",
+      "dist::src_middleware_notfound",
+      "dist::src_middleware_notfound_notfoundhandler",
+      "dist::src_middleware_requiredatabase",
+      "dist::src_middleware_requiredatabase_requiredatabase",
+      "dist::src_middleware_upload",
+      "dist::src_middleware_upload_allowed_extensions",
+      "dist::src_middleware_upload_createuploadmiddleware",
+      "dist::src_middleware_upload_multer_1",
+      "dist::src_middleware_upload_path_1",
+      "dist::src_middleware_upload_verifyfilemagicbytes",
+      "dist::src_services_cloudinary_service",
+      "dist::src_services_cloudinary_service_crypto_1",
+      "dist::src_services_cloudinary_service_upload",
+      "dist::src_services_storage_service",
+      "dist::src_services_storage_service_crypto_1",
+      "dist::src_services_storage_service_deleteprivateobject",
+      "dist::src_services_storage_service_generatesigneddownloadurl",
+      "dist::src_services_storage_service_path_1",
+      "dist::src_services_storage_service_promises_1",
+      "dist::src_services_storage_service_readprivateobject",
+      "dist::src_services_storage_service_resolvesafeprivatepath",
+      "dist::src_services_storage_service_uploadprivateobject",
+      "dist::src_services_storage_service_verifysigneddownloadparams",
+      "dist::src_utils_apperror",
+      "dist::src_utils_apperror_apperror",
+      "dist::src_utils_apperror_apperror_badrequest",
+      "dist::src_utils_apperror_apperror_conflict",
+      "dist::src_utils_apperror_apperror_constructor",
+      "dist::src_utils_apperror_apperror_forbidden",
+      "dist::src_utils_apperror_apperror_notfound",
+      "dist::src_utils_apperror_apperror_serviceunavailable",
+      "dist::src_utils_apperror_apperror_toomanyrequests",
+      "dist::src_utils_apperror_apperror_unauthorized"
+    ],
+    "8": [
+      "healthy_ghar_backend::package_dependencies_express",
+      "healthy_ghar_backend::ref_express"
+    ],
+    "9": [
+      "healthy_ghar_backend::package_dependencies_express_rate_limit",
+      "healthy_ghar_backend::ref_express_rate_limit"
+    ],
+    "10": [
+      "dist::src_middleware_sanitize",
+      "dist::src_middleware_sanitize_sanitizerequest",
+      "dist::src_modules_customers_customers_service",
+      "dist::src_modules_customers_customers_service_admingetcustomeractivity",
+      "dist::src_modules_customers_customers_service_admingetcustomerbyid",
+      "dist::src_modules_customers_customers_service_admingetcustomerorders",
+      "dist::src_modules_customers_customers_service_adminlistcustomers",
+      "dist::src_modules_customers_customers_service_adminupdatecustomer",
+      "dist::src_modules_customers_customers_service_createmyaddress",
+      "dist::src_modules_customers_customers_service_deletemyaddress",
+      "dist::src_modules_customers_customers_service_getmyprofile",
+      "dist::src_modules_customers_customers_service_listmyaddresses",
+      "dist::src_modules_customers_customers_service_updatemyaddress",
+      "dist::src_modules_customers_customers_service_updatemyprofile",
+      "dist::src_modules_staff_staff_service",
+      "dist::src_modules_staff_staff_service_createstaff",
+      "dist::src_modules_staff_staff_service_crypto_1",
+      "dist::src_modules_staff_staff_service_ensurenotremovinglastsuperadmin",
+      "dist::src_modules_staff_staff_service_getstaffbyid",
+      "dist::src_modules_staff_staff_service_invitestaff",
+      "dist::src_modules_staff_staff_service_liststaff",
+      "dist::src_modules_staff_staff_service_resolveandguardrolesandpermissions",
+      "dist::src_modules_staff_staff_service_revokeallstaffsessions",
+      "dist::src_modules_staff_staff_service_updatestaff",
+      "dist::src_services_emailtemplates",
+      "dist::src_services_emailtemplates_escapehtml",
+      "dist::src_services_emailtemplates_wrapmedicarelayout",
+      "dist::src_utils_phone",
+      "dist::src_utils_phone_isemailidentifier",
+      "dist::src_utils_phone_normalizeemail",
+      "dist::src_utils_phone_normalizephone",
+      "dist::src_utils_sanitize",
+      "dist::src_utils_sanitize_escaperegex",
+      "dist::src_utils_sanitize_slugify",
+      "dist::src_utils_sanitize_stripnosqloperators"
+    ],
+    "11": [
+      "dist::scripts_create_super_admin",
+      "dist::scripts_create_super_admin_bootstrapsuperadmin",
+      "dist::scripts_create_super_admin_dotenv_1",
+      "dist::scripts_seed",
+      "dist::scripts_seed_dotenv_1",
+      "dist::scripts_seed_seeddatabase",
+      "dist::src_config_database",
+      "dist::src_config_database_connectdatabase",
+      "dist::src_config_database_disconnectdatabase",
+      "dist::src_config_database_isdatabaseconnected",
+      "dist::src_config_database_mongoose_1",
+      "dist::src_config_database_runintransaction",
+      "dist::src_models_index",
+      "dist::src_modules_analytics_analytics_service",
+      "dist::src_modules_analytics_analytics_service_getcustomeranalytics",
+      "dist::src_modules_analytics_analytics_service_getinventoryanalytics",
+      "dist::src_modules_analytics_analytics_service_getorderanalytics",
+      "dist::src_modules_analytics_analytics_service_getoverview",
+      "dist::src_modules_analytics_analytics_service_getpendingactions",
+      "dist::src_modules_analytics_analytics_service_getprescriptionanalytics",
+      "dist::src_modules_analytics_analytics_service_getrevenueseries",
+      "dist::src_modules_analytics_analytics_service_gettopproducts",
+      "dist::src_modules_analytics_analytics_service_resolvedaterange",
+      "dist::src_modules_products_products_validation",
+      "dist::src_modules_products_products_validation_zod_1",
+      "dist::src_modules_rbac_rbac_constants",
+      "dist::src_modules_rbac_rbac_service",
+      "dist::src_modules_rbac_rbac_service_createrole",
+      "dist::src_modules_rbac_rbac_service_ensuredefaultrolesandpermissions",
+      "dist::src_modules_rbac_rbac_service_listpermissions",
+      "dist::src_modules_rbac_rbac_service_listroles",
+      "dist::src_modules_rbac_rbac_service_updaterolepermissions"
+    ],
+    "12": [
+      "healthy_ghar_backend::package_dependencies_mongoose",
+      "healthy_ghar_backend::ref_mongoose"
+    ],
+    "13": [
+      "dist::src_modules_inventory_inventory_service",
+      "dist::src_modules_inventory_inventory_service_adjustbatchstock",
+      "dist::src_modules_inventory_inventory_service_commitreservedallocations",
+      "dist::src_modules_inventory_inventory_service_createbatch",
+      "dist::src_modules_inventory_inventory_service_createwarehouse",
+      "dist::src_modules_inventory_inventory_service_crypto_1",
+      "dist::src_modules_inventory_inventory_service_getoverview",
+      "dist::src_modules_inventory_inventory_service_listbatches",
+      "dist::src_modules_inventory_inventory_service_liststockmovements",
+      "dist::src_modules_inventory_inventory_service_liststocktransfers",
+      "dist::src_modules_inventory_inventory_service_listwarehouses",
+      "dist::src_modules_inventory_inventory_service_mongoose_1",
+      "dist::src_modules_inventory_inventory_service_reservefefostock",
+      "dist::src_modules_inventory_inventory_service_restoreallocations",
+      "dist::src_modules_inventory_inventory_service_syncinventorytotals",
+      "dist::src_modules_inventory_inventory_service_transferstock",
+      "dist::src_modules_inventory_inventory_service_updatewarehouse"
+    ],
+    "14": [
+      "healthy_ghar_backend::package_dependencies_pino_http",
+      "healthy_ghar_backend::ref_pino_http"
+    ],
+    "15": [
+      "dist::src_modules_cart_cart_service",
+      "dist::src_modules_cart_cart_service_additem",
+      "dist::src_modules_cart_cart_service_addtowishlist",
+      "dist::src_modules_cart_cart_service_applycoupon",
+      "dist::src_modules_cart_cart_service_clearcart",
+      "dist::src_modules_cart_cart_service_evaluatecouponserverside",
+      "dist::src_modules_cart_cart_service_getcart",
+      "dist::src_modules_cart_cart_service_getorcreatecart",
+      "dist::src_modules_cart_cart_service_getshippingpolicy",
+      "dist::src_modules_cart_cart_service_getwishlist",
+      "dist::src_modules_cart_cart_service_hydratecart",
+      "dist::src_modules_cart_cart_service_mergeguestcartintouser",
+      "dist::src_modules_cart_cart_service_removecoupon",
+      "dist::src_modules_cart_cart_service_removefromwishlist",
+      "dist::src_modules_cart_cart_service_removeitem",
+      "dist::src_modules_cart_cart_service_updateitemquantity"
+    ],
+    "16": [
+      "dist::src_modules_suppliers_suppliers_service",
+      "dist::src_modules_suppliers_suppliers_service_approvepurchaseorder",
+      "dist::src_modules_suppliers_suppliers_service_archivesupplier",
+      "dist::src_modules_suppliers_suppliers_service_createpurchaseorder",
+      "dist::src_modules_suppliers_suppliers_service_createsupplier",
+      "dist::src_modules_suppliers_suppliers_service_crypto_1",
+      "dist::src_modules_suppliers_suppliers_service_getsupplierbyid",
+      "dist::src_modules_suppliers_suppliers_service_listgoodsreceipts",
+      "dist::src_modules_suppliers_suppliers_service_listpurchaseorders",
+      "dist::src_modules_suppliers_suppliers_service_listsuppliers",
+      "dist::src_modules_suppliers_suppliers_service_mongoose_1",
+      "dist::src_modules_suppliers_suppliers_service_receivegoodsreceipt",
+      "dist::src_modules_suppliers_suppliers_service_recordsupplierpayment",
+      "dist::src_modules_suppliers_suppliers_service_rejectpurchaseorder",
+      "dist::src_modules_suppliers_suppliers_service_updatesupplier",
+      "ref_mongoose"
+    ],
+    "17": [
+      "healthy_ghar_backend::package_devdependencies_supertest",
+      "healthy_ghar_backend::ref_supertest"
+    ],
+    "18": [
+      "dist::src_config_swagger",
+      "dist::src_modules_analytics_analytics_routes",
+      "dist::src_modules_analytics_analytics_routes_express_1",
+      "dist::src_modules_audit_audit_routes",
+      "dist::src_modules_audit_audit_routes_express_1",
+      "dist::src_modules_audit_audit_routes_router",
+      "dist::src_modules_inventory_inventory_routes",
+      "dist::src_modules_inventory_inventory_routes_express_1",
+      "dist::src_modules_products_products_routes",
+      "dist::src_modules_products_products_routes_express_1",
+      "dist::src_routes_index",
+      "dist::src_routes_index_express_1",
+      "dist::src_routes_index_mongoose_1",
+      "dist::src_routes_index_swagger_ui_express_1",
+      "ref_express"
+    ],
+    "19": [
+      "dist::src_modules_prescriptions_prescriptions_service",
+      "dist::src_modules_prescriptions_prescriptions_service_admingetprescriptionbyid",
+      "dist::src_modules_prescriptions_prescriptions_service_adminlistprescriptions",
+      "dist::src_modules_prescriptions_prescriptions_service_approveprescription",
+      "dist::src_modules_prescriptions_prescriptions_service_assignpharmacist",
+      "dist::src_modules_prescriptions_prescriptions_service_crypto_1",
+      "dist::src_modules_prescriptions_prescriptions_service_getsigneddocumentdownload",
+      "dist::src_modules_prescriptions_prescriptions_service_listcustomerprescriptions",
+      "dist::src_modules_prescriptions_prescriptions_service_rejectprescription",
+      "dist::src_modules_prescriptions_prescriptions_service_requestclarification",
+      "dist::src_modules_prescriptions_prescriptions_service_submitclarification",
+      "dist::src_modules_prescriptions_prescriptions_service_uploadprescription",
+      "dist::src_services_notification_service",
+      "dist::src_services_notification_service_notifyuser"
+    ],
+    "20": [
+      "dist::src_modules_orders_orders_service",
+      "dist::src_modules_orders_orders_service_admingetorderbyid",
+      "dist::src_modules_orders_orders_service_adminlistorders",
+      "dist::src_modules_orders_orders_service_admintransitionorderstatus",
+      "dist::src_modules_orders_orders_service_cancelorder",
+      "dist::src_modules_orders_orders_service_checkout",
+      "dist::src_modules_orders_orders_service_crypto_1",
+      "dist::src_modules_orders_orders_service_getcustomerorderbyid",
+      "dist::src_modules_orders_orders_service_getorcreateinvoice",
+      "dist::src_modules_orders_orders_service_getorderhistory",
+      "dist::src_modules_orders_orders_service_getordertracking",
+      "dist::src_modules_orders_orders_service_listcustomerorders",
+      "dist::src_modules_orders_orders_service_mongoose_1"
+    ],
+    "21": [
+      "dist::src_config_env",
+      "dist::src_config_env_crypto_1",
+      "dist::src_config_env_dotenv_1",
+      "dist::src_config_env_envschema",
+      "dist::src_config_env_ephemeralaccesssecret",
+      "dist::src_config_env_ephemeralrefreshsecret",
+      "dist::src_config_env_ephemeralsignedurlsecret",
+      "dist::src_config_env_parsed",
+      "dist::src_config_env_zod_1",
+      "dist::src_services_shipping_service",
+      "dist::src_services_shipping_service_createshipment",
+      "dist::src_services_shipping_service_crypto_1"
+    ],
+    "22": [
+      "dist::src_modules_auth_auth_validation",
+      "dist::src_modules_auth_auth_validation_acceptstaffinvitationschema",
+      "dist::src_modules_auth_auth_validation_changepasswordschema",
+      "dist::src_modules_auth_auth_validation_registerschema",
+      "dist::src_modules_auth_auth_validation_resetpasswordschema",
+      "dist::src_modules_auth_auth_validation_zod_1",
+      "dist::src_modules_staff_staff_validation",
+      "dist::src_modules_staff_staff_validation_zod_1",
+      "dist::src_utils_password",
+      "dist::src_utils_password_bcryptjs_1",
+      "dist::src_utils_password_comparepassword",
+      "dist::src_utils_password_hashpassword"
+    ],
+    "23": [
+      "dist::src_modules_customers_customers_validation",
+      "dist::src_modules_customers_customers_validation_zod_1",
+      "dist::src_modules_payments_payments_routes",
+      "dist::src_modules_payments_payments_routes_express_1",
+      "dist::src_modules_payments_payments_routes_zod_1",
+      "dist::src_modules_suppliers_suppliers_routes",
+      "dist::src_modules_suppliers_suppliers_routes_express_1",
+      "dist::src_modules_suppliers_suppliers_routes_zod_1",
+      "dist::src_modules_suppliers_suppliers_validation",
+      "dist::src_modules_suppliers_suppliers_validation_receivegoodsschema",
+      "dist::src_modules_suppliers_suppliers_validation_zod_1",
+      "ref_zod"
+    ],
+    "24": [
+      "dist::src_modules_refunds_refunds_service",
+      "dist::src_modules_refunds_refunds_service_adminlistrefunds",
+      "dist::src_modules_refunds_refunds_service_adminlistreturns",
+      "dist::src_modules_refunds_refunds_service_approveandprocessrefund",
+      "dist::src_modules_refunds_refunds_service_createrefund",
+      "dist::src_modules_refunds_refunds_service_crypto_1",
+      "dist::src_modules_refunds_refunds_service_listcustomerrefundsandreturns",
+      "dist::src_modules_refunds_refunds_service_requestreturn",
+      "dist::src_modules_refunds_refunds_service_reviewreturn",
+      "dist::src_utils_calculations",
+      "dist::src_utils_calculations_calculateordertotals",
+      "dist::src_utils_calculations_roundcurrency"
+    ],
+    "25": [
+      "dist::src_modules_auth_auth_controller",
+      "dist::src_modules_auth_auth_routes",
+      "dist::src_modules_auth_auth_routes_express_1",
+      "dist::src_modules_auth_auth_routes_router",
+      "dist::src_modules_settings_settings_routes",
+      "dist::src_modules_settings_settings_routes_express_1",
+      "dist::src_modules_settings_settings_routes_zod_1",
+      "dist::src_utils_response",
+      "dist::src_utils_response_sendcreated",
+      "dist::src_utils_response_senderror",
+      "dist::src_utils_response_sendsuccess"
+    ],
+    "26": [
+      "healthy_ghar_backend::package_devdependencies_types_supertest",
+      "healthy_ghar_backend::ref_types_supertest"
+    ],
+    "27": [
+      "dist::src_modules_payments_payments_service",
+      "dist::src_modules_payments_payments_service_adminlistpayments",
+      "dist::src_modules_payments_payments_service_adminreconcilepayment",
+      "dist::src_modules_payments_payments_service_handlerazorpaywebhook",
+      "dist::src_modules_payments_payments_service_listcustomerpayments",
+      "dist::src_modules_payments_payments_service_markpaymentcapturedtx",
+      "dist::src_modules_payments_payments_service_markpaymentfailedtx",
+      "dist::src_modules_payments_payments_service_reportpaymentfailure",
+      "dist::src_modules_payments_payments_service_verifyclientpayment",
+      "dist::src_services_invoice_service",
+      "dist::src_services_invoice_service_generatefororder"
+    ],
+    "28": [
+      "dist::src_modules_products_products_service",
+      "dist::src_modules_products_products_service_adminlistproducts",
+      "dist::src_modules_products_products_service_archiveproduct",
+      "dist::src_modules_products_products_service_bulkexport",
+      "dist::src_modules_products_products_service_bulkimport",
+      "dist::src_modules_products_products_service_createproduct",
+      "dist::src_modules_products_products_service_createvariant",
+      "dist::src_modules_products_products_service_getpublicproductbyslug",
+      "dist::src_modules_products_products_service_getsaleablestockmap",
+      "dist::src_modules_products_products_service_listpublicproducts",
+      "dist::src_modules_products_products_service_updateproduct"
+    ],
+    "29": [
+      "dist::src_app",
+      "dist::src_app_cookie_parser_1",
+      "dist::src_app_cors_1",
+      "dist::src_app_createbackendapp",
+      "dist::src_app_express_1",
+      "dist::src_app_helmet_1",
+      "dist::src_config_cors",
+      "dist::src_middleware_ratelimiter",
+      "dist::src_middleware_ratelimiter_buildlimiter",
+      "dist::src_middleware_ratelimiter_express_rate_limit_1"
+    ],
+    "30": [
+      "dist::src_config_mailer",
+      "dist::src_config_mailer_getmailtransporter",
+      "dist::src_config_mailer_nodemailer_1",
+      "dist::src_config_mailer_verifymailtransport",
+      "dist::src_services_email_service",
+      "dist::src_services_email_service_send",
+      "dist::src_services_whatsapp_otp_service",
+      "dist::src_services_whatsapp_otp_service_send",
+      "dist::src_utils_logger",
+      "dist::src_utils_logger_pino_1"
+    ],
+    "31": [
+      "dist::src_middleware_authenticate",
+      "dist::src_middleware_authenticate_authenticate",
+      "dist::src_middleware_authenticate_extractaccesstoken",
+      "dist::src_middleware_authenticate_optionalauthenticate",
+      "dist::src_modules_shipments_shipments_routes",
+      "dist::src_modules_shipments_shipments_routes_express_1",
+      "dist::src_modules_shipments_shipments_routes_zod_1",
+      "dist::src_modules_staff_staff_routes",
+      "dist::src_modules_staff_staff_routes_express_1",
+      "dist::src_modules_staff_staff_routes_router"
+    ],
+    "32": [
+      "dist::src_middleware_requirepermission",
+      "dist::src_middleware_requirepermission_requireanypermission",
+      "dist::src_middleware_requirepermission_requirepermission",
+      "dist::src_modules_refunds_refunds_routes",
+      "dist::src_modules_refunds_refunds_routes_express_1",
+      "dist::src_modules_refunds_refunds_routes_zod_1",
+      "dist::src_modules_support_support_routes",
+      "dist::src_modules_support_support_routes_crypto_1",
+      "dist::src_modules_support_support_routes_express_1",
+      "dist::src_modules_support_support_routes_zod_1"
+    ],
+    "33": [
+      "dist::src_middleware_validate",
+      "dist::src_middleware_validate_validate",
+      "dist::src_middleware_validate_zod_1",
+      "dist::src_modules_categories_categories_routes",
+      "dist::src_modules_categories_categories_routes_categorybodyschema",
+      "dist::src_modules_categories_categories_routes_express_1",
+      "dist::src_modules_categories_categories_routes_zod_1",
+      "dist::src_modules_customers_customers_routes",
+      "dist::src_modules_customers_customers_routes_express_1"
+    ],
+    "34": [
+      "dist::src_modules_notifications_notifications_routes",
+      "dist::src_modules_notifications_notifications_routes_express_1",
+      "dist::src_modules_notifications_notifications_routes_zod_1",
+      "dist::src_modules_reviews_reviews_routes",
+      "dist::src_modules_reviews_reviews_routes_express_1",
+      "dist::src_modules_reviews_reviews_routes_recomputeproductrating",
+      "dist::src_modules_reviews_reviews_routes_zod_1",
+      "dist::src_utils_asynchandler",
+      "dist::src_utils_asynchandler_asynchandler"
+    ],
+    "35": [
+      "dist::src_config_redis",
+      "dist::src_config_redis_closeredisconnection",
+      "dist::src_config_redis_getredisconnection",
+      "dist::src_config_redis_ioredis_1",
+      "dist::src_config_redis_verifyredisconnection",
+      "dist::src_server",
+      "dist::src_server_startstandaloneserver"
+    ],
+    "36": [
+      "dist::src_jobs_queue",
+      "dist::src_jobs_queue_bullmq_1",
+      "dist::src_jobs_queue_enqueueemailjob",
+      "dist::src_jobs_queue_getqueues",
+      "dist::src_jobs_queue_initializequeues",
+      "dist::src_jobs_queue_runexpiryalertscan",
+      "ref_bullmq"
+    ],
+    "37": [
+      "dist::src_middleware_csrf",
+      "dist::src_middleware_csrf_crypto_1",
+      "dist::src_middleware_csrf_csrf_exempt_path_prefixes",
+      "dist::src_middleware_csrf_csrfprotection",
+      "dist::src_middleware_csrf_generatecsrftoken",
+      "dist::src_middleware_csrf_safe_methods",
+      "dist::src_middleware_csrf_setcsrfcookie"
+    ],
+    "38": [
+      "dist::src_models_order_model",
+      "dist::src_models_order_model_mongoose_1",
+      "dist::src_models_order_model_orderschema",
+      "dist::src_models_orderstatushistory_model",
+      "dist::src_models_orderstatushistory_model_mongoose_1",
+      "dist::src_models_orderstatushistory_model_orderstatushistoryschema"
+    ],
+    "39": [
+      "dist::src_models_prescription_model",
+      "dist::src_models_prescription_model_mongoose_1",
+      "dist::src_models_prescription_model_prescriptionschema",
+      "dist::src_models_prescriptionreview_model",
+      "dist::src_models_prescriptionreview_model_mongoose_1",
+      "dist::src_models_prescriptionreview_model_prescriptionreviewschema"
+    ],
+    "40": [
+      "dist::src_modules_marketing_marketing_routes",
+      "dist::src_modules_marketing_marketing_routes_bannerschema",
+      "dist::src_modules_marketing_marketing_routes_campaignschema",
+      "dist::src_modules_marketing_marketing_routes_couponschema",
+      "dist::src_modules_marketing_marketing_routes_express_1",
+      "dist::src_modules_marketing_marketing_routes_zod_1"
+    ],
+    "41": [
+      "dist::src_modules_rbac_rbac_routes",
+      "dist::src_modules_rbac_rbac_routes_createroleschema",
+      "dist::src_modules_rbac_rbac_routes_express_1",
+      "dist::src_modules_rbac_rbac_routes_router",
+      "dist::src_modules_rbac_rbac_routes_updateroleschema",
+      "dist::src_modules_rbac_rbac_routes_zod_1"
+    ],
+    "42": [
+      "dist::src_services_payment_service",
+      "dist::src_services_payment_service_createorder",
+      "dist::src_services_payment_service_createrefund",
+      "dist::src_services_payment_service_crypto_1",
+      "dist::src_services_payment_service_verifycheckoutsignature",
+      "dist::src_services_payment_service_verifywebhooksignature"
+    ],
+    "43": [
+      "dist::src_middleware_errorhandler",
+      "dist::src_middleware_errorhandler_errorhandler",
+      "dist::src_middleware_errorhandler_mongoose_1",
+      "dist::src_middleware_errorhandler_multer_1",
+      "dist::src_middleware_errorhandler_zod_1"
+    ],
+    "44": [
+      "dist::src_middleware_requestlogger",
+      "dist::src_middleware_requestlogger_attachrequestid",
+      "dist::src_middleware_requestlogger_crypto_1",
+      "dist::src_middleware_requestlogger_pino_http_1",
+      "dist::src_middleware_requestlogger_requestlogger"
+    ],
+    "45": [
+      "dist::src_modules_brands_brands_routes",
+      "dist::src_modules_brands_brands_routes_brandbodyschema",
+      "dist::src_modules_brands_brands_routes_express_1",
+      "dist::src_modules_brands_brands_routes_zod_1"
+    ],
+    "46": [
+      "dist::src_modules_cart_cart_routes",
+      "dist::src_modules_cart_cart_routes_express_1",
+      "dist::src_modules_cart_cart_routes_getidentity",
+      "dist::src_modules_cart_cart_routes_zod_1"
+    ],
+    "47": [
+      "dist::src_modules_doctors_doctors_routes",
+      "dist::src_modules_doctors_doctors_routes_crypto_1",
+      "dist::src_modules_doctors_doctors_routes_express_1",
+      "dist::src_modules_doctors_doctors_routes_zod_1"
+    ],
+    "48": [
+      "dist::src_modules_inventory_inventory_validation",
+      "dist::src_modules_inventory_inventory_validation_adjuststockschema",
+      "dist::src_modules_inventory_inventory_validation_createbatchschema",
+      "dist::src_modules_inventory_inventory_validation_zod_1"
+    ],
+    "49": [
+      "dist::src_modules_orders_orders_routes",
+      "dist::src_modules_orders_orders_routes_checkoutschema",
+      "dist::src_modules_orders_orders_routes_express_1",
+      "dist::src_modules_orders_orders_routes_zod_1"
+    ],
+    "50": [
+      "dist::src_modules_prescriptions_prescriptions_routes",
+      "dist::src_modules_prescriptions_prescriptions_routes_express_1",
+      "dist::src_modules_prescriptions_prescriptions_routes_rxupload",
+      "dist::src_modules_prescriptions_prescriptions_routes_zod_1"
+    ],
+    "51": [
+      "dist::src_services_audit_service",
+      "dist::src_services_audit_service_record",
+      "dist::src_services_audit_service_redactobject",
+      "dist::src_services_audit_service_sensitive_keys"
+    ],
+    "52": [
+      "dist::src_models_activitylog_model",
+      "dist::src_models_activitylog_model_activitylogschema",
+      "dist::src_models_activitylog_model_mongoose_1"
+    ],
+    "53": [
+      "dist::src_models_address_model",
+      "dist::src_models_address_model_addressschema",
+      "dist::src_models_address_model_mongoose_1"
+    ],
+    "54": [
+      "dist::src_models_banner_model",
+      "dist::src_models_banner_model_bannerschema",
+      "dist::src_models_banner_model_mongoose_1"
+    ],
+    "55": [
+      "dist::src_models_batch_model",
+      "dist::src_models_batch_model_batchschema",
+      "dist::src_models_batch_model_mongoose_1"
+    ],
+    "56": [
+      "dist::src_models_brand_model",
+      "dist::src_models_brand_model_brandschema",
+      "dist::src_models_brand_model_mongoose_1"
+    ],
+    "57": [
+      "dist::src_models_campaign_model",
+      "dist::src_models_campaign_model_campaignschema",
+      "dist::src_models_campaign_model_mongoose_1"
+    ],
+    "58": [
+      "dist::src_models_cart_model",
+      "dist::src_models_cart_model_cartschema",
+      "dist::src_models_cart_model_mongoose_1"
+    ],
+    "59": [
+      "dist::src_models_category_model",
+      "dist::src_models_category_model_categoryschema",
+      "dist::src_models_category_model_mongoose_1"
+    ],
+    "60": [
+      "dist::src_models_consultation_model",
+      "dist::src_models_consultation_model_consultationschema",
+      "dist::src_models_consultation_model_mongoose_1"
+    ],
+    "61": [
+      "dist::src_models_coupon_model",
+      "dist::src_models_coupon_model_couponschema",
+      "dist::src_models_coupon_model_mongoose_1"
+    ],
+    "62": [
+      "dist::src_models_couponusage_model",
+      "dist::src_models_couponusage_model_couponusageschema",
+      "dist::src_models_couponusage_model_mongoose_1"
+    ],
+    "63": [
+      "dist::src_models_customerprofile_model",
+      "dist::src_models_customerprofile_model_customerprofileschema",
+      "dist::src_models_customerprofile_model_mongoose_1"
+    ],
+    "64": [
+      "dist::src_models_deliverypartner_model",
+      "dist::src_models_deliverypartner_model_deliverypartnerschema",
+      "dist::src_models_deliverypartner_model_mongoose_1"
+    ],
+    "65": [
+      "dist::src_models_doctor_model",
+      "dist::src_models_doctor_model_doctorschema",
+      "dist::src_models_doctor_model_mongoose_1"
+    ],
+    "66": [
+      "dist::src_models_doctoravailability_model",
+      "dist::src_models_doctoravailability_model_doctoravailabilityschema",
+      "dist::src_models_doctoravailability_model_mongoose_1"
+    ],
+    "67": [
+      "dist::src_models_goodsreceipt_model",
+      "dist::src_models_goodsreceipt_model_goodsreceiptschema",
+      "dist::src_models_goodsreceipt_model_mongoose_1"
+    ],
+    "68": [
+      "dist::src_models_inventory_model",
+      "dist::src_models_inventory_model_inventoryschema",
+      "dist::src_models_inventory_model_mongoose_1"
+    ],
+    "69": [
+      "dist::src_models_invoice_model",
+      "dist::src_models_invoice_model_invoiceschema",
+      "dist::src_models_invoice_model_mongoose_1"
+    ],
+    "70": [
+      "dist::src_models_notification_model",
+      "dist::src_models_notification_model_mongoose_1",
+      "dist::src_models_notification_model_notificationschema"
+    ],
+    "71": [
+      "dist::src_models_notificationtemplate_model",
+      "dist::src_models_notificationtemplate_model_mongoose_1",
+      "dist::src_models_notificationtemplate_model_notificationtemplateschema"
+    ],
+    "72": [
+      "dist::src_models_otpverification_model",
+      "dist::src_models_otpverification_model_mongoose_1",
+      "dist::src_models_otpverification_model_otpverificationschema"
+    ],
+    "73": [
+      "dist::src_models_payment_model",
+      "dist::src_models_payment_model_mongoose_1",
+      "dist::src_models_payment_model_paymentschema"
+    ],
+    "74": [
+      "dist::src_models_permission_model",
+      "dist::src_models_permission_model_mongoose_1",
+      "dist::src_models_permission_model_permissionschema"
+    ],
+    "75": [
+      "dist::src_models_product_model",
+      "dist::src_models_product_model_mongoose_1",
+      "dist::src_models_product_model_productschema"
+    ],
+    "76": [
+      "dist::src_models_productreview_model",
+      "dist::src_models_productreview_model_mongoose_1",
+      "dist::src_models_productreview_model_productreviewschema"
+    ],
+    "77": [
+      "dist::src_models_productvariant_model",
+      "dist::src_models_productvariant_model_mongoose_1",
+      "dist::src_models_productvariant_model_productvariantschema"
+    ],
+    "78": [
+      "dist::src_models_purchaseorder_model",
+      "dist::src_models_purchaseorder_model_mongoose_1",
+      "dist::src_models_purchaseorder_model_purchaseorderschema"
+    ],
+    "79": [
+      "dist::src_models_refund_model",
+      "dist::src_models_refund_model_mongoose_1",
+      "dist::src_models_refund_model_refundschema"
+    ],
+    "80": [
+      "dist::src_models_returnrequest_model",
+      "dist::src_models_returnrequest_model_mongoose_1",
+      "dist::src_models_returnrequest_model_returnrequestschema"
+    ],
+    "81": [
+      "dist::src_models_role_model",
+      "dist::src_models_role_model_mongoose_1",
+      "dist::src_models_role_model_roleschema"
+    ],
+    "82": [
+      "dist::src_models_shipment_model",
+      "dist::src_models_shipment_model_mongoose_1",
+      "dist::src_models_shipment_model_shipmentschema"
+    ],
+    "83": [
+      "dist::src_models_staffinvitation_model",
+      "dist::src_models_staffinvitation_model_mongoose_1",
+      "dist::src_models_staffinvitation_model_staffinvitationschema"
+    ],
+    "84": [
+      "dist::src_models_stockmovement_model",
+      "dist::src_models_stockmovement_model_mongoose_1",
+      "dist::src_models_stockmovement_model_stockmovementschema"
+    ],
+    "85": [
+      "dist::src_models_stocktransfer_model",
+      "dist::src_models_stocktransfer_model_mongoose_1",
+      "dist::src_models_stocktransfer_model_stocktransferschema"
+    ],
+    "86": [
+      "dist::src_models_supplier_model",
+      "dist::src_models_supplier_model_mongoose_1",
+      "dist::src_models_supplier_model_supplierschema"
+    ],
+    "87": [
+      "dist::src_models_supportmessage_model",
+      "dist::src_models_supportmessage_model_mongoose_1",
+      "dist::src_models_supportmessage_model_supportmessageschema"
+    ],
+    "88": [
+      "dist::src_models_supportticket_model",
+      "dist::src_models_supportticket_model_mongoose_1",
+      "dist::src_models_supportticket_model_supportticketschema"
+    ],
+    "89": [
+      "dist::src_models_systemsetting_model",
+      "dist::src_models_systemsetting_model_mongoose_1",
+      "dist::src_models_systemsetting_model_systemsettingschema"
+    ],
+    "90": [
+      "dist::src_models_user_model",
+      "dist::src_models_user_model_mongoose_1",
+      "dist::src_models_user_model_userschema"
+    ],
+    "91": [
+      "dist::src_models_usersession_model",
+      "dist::src_models_usersession_model_mongoose_1",
+      "dist::src_models_usersession_model_usersessionschema"
+    ],
+    "92": [
+      "dist::src_models_warehouse_model",
+      "dist::src_models_warehouse_model_mongoose_1",
+      "dist::src_models_warehouse_model_warehouseschema"
+    ],
+    "93": [
+      "dist::src_models_webhookevent_model",
+      "dist::src_models_webhookevent_model_mongoose_1",
+      "dist::src_models_webhookevent_model_webhookeventschema"
+    ],
+    "94": [
+      "dist::src_models_wishlist_model",
+      "dist::src_models_wishlist_model_mongoose_1",
+      "dist::src_models_wishlist_model_wishlistschema"
+    ],
+    "95": [
+      "dist::src_utils_pagination",
+      "dist::src_utils_pagination_buildpaginationmeta",
+      "dist::src_utils_pagination_parsepagination"
+    ],
+    "96": [
+      "healthy_ghar_backend::package_dependencies_multer",
+      "healthy_ghar_backend::ref_multer"
+    ]
+  },
+  "cohesion": {
+    "0": 0.14285714285714285,
+    "1": 0.13333333333333333,
+    "2": 0.2222222222222222,
+    "3": 0.09523809523809523,
+    "4": 0.08695652173913043,
+    "5": 0.0507399577167019,
+    "6": 1.0,
+    "7": 0.05668016194331984,
+    "8": 1.0,
+    "9": 1.0,
+    "10": 0.06890756302521009,
+    "11": 0.07056451612903226,
+    "12": 1.0,
+    "13": 0.16176470588235295,
+    "14": 1.0,
+    "15": 0.2833333333333333,
+    "16": 0.125,
+    "17": 1.0,
+    "18": 0.17142857142857143,
+    "19": 0.14285714285714285,
+    "20": 0.16666666666666666,
+    "21": 0.16666666666666666,
+    "22": 0.16666666666666666,
+    "23": 0.18181818181818182,
+    "24": 0.16666666666666666,
+    "25": 0.18181818181818182,
+    "26": 1.0,
+    "27": 0.2545454545454545,
+    "28": 0.2545454545454545,
+    "29": 0.2,
+    "30": 0.2222222222222222,
+    "31": 0.24444444444444444,
+    "32": 0.2,
+    "33": 0.2222222222222222,
+    "34": 0.2222222222222222,
+    "35": 0.2857142857142857,
+    "36": 0.2857142857142857,
+    "37": 0.2857142857142857,
+    "38": 0.3333333333333333,
+    "39": 0.3333333333333333,
+    "40": 0.3333333333333333,
+    "41": 0.3333333333333333,
+    "42": 0.3333333333333333,
+    "43": 0.4,
+    "44": 0.4,
+    "45": 0.5,
+    "46": 0.5,
+    "47": 0.5,
+    "48": 0.5,
+    "49": 0.5,
+    "50": 0.5,
+    "51": 0.6666666666666666,
+    "52": 0.6666666666666666,
+    "53": 0.6666666666666666,
+    "54": 0.6666666666666666,
+    "55": 0.6666666666666666,
+    "56": 0.6666666666666666,
+    "57": 0.6666666666666666,
+    "58": 0.6666666666666666,
+    "59": 0.6666666666666666,
+    "60": 0.6666666666666666,
+    "61": 0.6666666666666666,
+    "62": 0.6666666666666666,
+    "63": 0.6666666666666666,
+    "64": 0.6666666666666666,
+    "65": 0.6666666666666666,
+    "66": 0.6666666666666666,
+    "67": 0.6666666666666666,
+    "68": 0.6666666666666666,
+    "69": 0.6666666666666666,
+    "70": 0.6666666666666666,
+    "71": 0.6666666666666666,
+    "72": 0.6666666666666666,
+    "73": 0.6666666666666666,
+    "74": 0.6666666666666666,
+    "75": 0.6666666666666666,
+    "76": 0.6666666666666666,
+    "77": 0.6666666666666666,
+    "78": 0.6666666666666666,
+    "79": 0.6666666666666666,
+    "80": 0.6666666666666666,
+    "81": 0.6666666666666666,
+    "82": 0.6666666666666666,
+    "83": 0.6666666666666666,
+    "84": 0.6666666666666666,
+    "85": 0.6666666666666666,
+    "86": 0.6666666666666666,
+    "87": 0.6666666666666666,
+    "88": 0.6666666666666666,
+    "89": 0.6666666666666666,
+    "90": 0.6666666666666666,
+    "91": 0.6666666666666666,
+    "92": 0.6666666666666666,
+    "93": 0.6666666666666666,
+    "94": 0.6666666666666666,
+    "95": 0.6666666666666666,
+    "96": 1.0
+  },
+  "gods": [
+    {
+      "id": "healthy_ghar_backend::tsconfig_compileroptions",
+      "label": "compilerOptions",
+      "degree": 12
+    },
+    {
+      "id": "healthy_ghar_backend::package_scripts",
+      "label": "scripts",
+      "degree": 9
+    },
+    {
+      "id": "dist::src_modules_cart_cart_service_getorcreatecart",
+      "label": "getOrCreateCart()",
+      "degree": 9
+    },
+    {
+      "id": "dist::src_modules_cart_cart_service_hydratecart",
+      "label": "hydrateCart()",
+      "degree": 9
+    },
+    {
+      "id": "dist::src_utils_apperror_apperror",
+      "label": "AppError",
+      "degree": 9
+    },
+    {
+      "id": "dist::src_modules_inventory_inventory_service_syncinventorytotals",
+      "label": "syncInventoryTotals()",
+      "degree": 7
+    },
+    {
+      "id": "dist::src_modules_cart_cart_service_getcart",
+      "label": "getCart()",
+      "degree": 4
+    },
+    {
+      "id": "dist::src_modules_cart_cart_service_mergeguestcartintouser",
+      "label": "mergeGuestCartIntoUser()",
+      "degree": 4
+    },
+    {
+      "id": "dist::src_modules_products_products_service_getsaleablestockmap",
+      "label": "getSaleableStockMap()",
+      "degree": 4
+    },
+    {
+      "id": "dist::src_modules_staff_staff_service_resolveandguardrolesandpermissions",
+      "label": "resolveAndGuardRolesAndPermissions()",
+      "degree": 4
+    }
+  ],
+  "surprises": [],
+  "questions": [
+    {
+      "type": "bridge_node",
+      "question": "Why does `dependencies` connect `Community 3` to `Community 0`, `Community 96`, `Community 6`, `Community 8`, `Community 9`, `Community 12`, `Community 14`?",
+      "why": "High betweenness centrality (0.003) - this node is a cross-community bridge."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 0` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `scripts` connect `Community 2` to `Community 0`?",
+      "why": "High betweenness centrality (0.003) - this node is a cross-community bridge."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 1` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.13333333333333333 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 3` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.09523809523809523 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 4` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.08695652173913043 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 5` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.0507399577167019 - nodes in this community are weakly interconnected."
+    }
+  ]
+}
